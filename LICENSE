@@ -19,3 +19,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+## License
+This project's source code is open-source under the MIT License.  
+Third-party components (`bass.pas` header and runtime BASS DLLs) are copyright © [Un4seen Developments](https://un4seen.com) and subject to their respective license terms.
